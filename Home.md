@@ -1,6 +1,6 @@
 Welcome to the Personal-Project_01 wiki!
 
-# **idea** ==> Medicine shop
+# Online Medicine shop
 - users can register 
 - After registration is complete users can either enter username and password 
 OR 
